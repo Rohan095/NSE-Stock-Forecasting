@@ -1,0 +1,13 @@
+gradio
+fastapi
+uvicorn
+yfinance
+pandas
+numpy
+scikit-learn
+lightgbm
+torch
+matplotlib
+joblib
+tqdm
+pyarrow
